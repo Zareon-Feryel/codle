@@ -1,0 +1,27 @@
+import type { TWord } from "$lib/types/types";
+
+export const WORDS: TWord[] = [
+	{ word: "REACT", hint: "A popular JavaScript library for building user interfaces" },
+	{ word: "VUEJS", hint: "A progressive JavaScript framework for building user interfaces" },
+	{ word: "SWIFT", hint: "A powerful programming language for iOS and macOS development" },
+	{ word: "NUMPY", hint: "A fundamental package for scientific computing with Python" },
+	{ word: "MYSQL", hint: "An open-source relational database management system" },
+	{ word: "LINUX", hint: "An open-source operating system kernel" },
+	{ word: "FLASK", hint: "A lightweight web framework for Python" },
+	{ word: "AZURE", hint: "Microsoft's cloud computing service" },
+	{ word: "ARRAY", hint: "A data structure that holds a collection of elements" },
+	{ word: "CLASS", hint: "A blueprint for creating objects in object-oriented programming" },
+	{ word: "DEBUG", hint: "The process of identifying and removing errors from code" },
+	{ word: "HTTPS", hint: "A secure version of the Hypertext Transfer Protocol" },
+	{ word: "TOKEN", hint: "A piece of data used for authentication or authorization" },
+	{ word: "QUEUE", hint: "A data structure that follows the First In First Out (FIFO) principle" },
+	{ word: "STACK", hint: "" },
+	{ word: "OAUTH", hint: "An open standard for access delegation commonly used for token-based authentication" },
+	{ word: "REGEX", hint: "A sequence of characters that forms a search pattern, often used for string matching" },
+	{ word: "SHELL", hint: "A command-line interpreter that provides a user interface for access to an operating system's services" },
+	{ word: "NGINX", hint: "A high-performance web server and reverse proxy server" },
+	{ word: "ASCII", hint: "A character encoding standard for electronic communication" },
+	{ word: "PIXEL", hint: "The smallest unit of a digital image or display" },
+	{ word: "ADMIN", hint: "A user with elevated privileges to manage a system or application" },
+	{ word: "LOGIN", hint: "The process of gaining access to a computer system or application by providing credentials" },
+];
