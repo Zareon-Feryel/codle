@@ -7,6 +7,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Codle - Guess the word</title>
 </svelte:head>
 
 <div class="bg-accent h-screen text-white">

@@ -110,6 +110,11 @@
 </script>
 
 <div class="bg-accent h-full text-white">
+	<div class="pb-2 text-center">
+		<p>
+			Welcome to Codle ! Guess the <b class="italic">tech</b> word in 6 tries.
+		</p>
+	</div>
 	{#if win !== undefined}
 		<Endgame isWin={win} word={word.word} />
 	{:else}
